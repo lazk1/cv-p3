@@ -1,1 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #000000;
+  list-style-type: none;
+}
 
+body {
+  padding: 6px;
+  font-family: system-ui, sans-serif;
+  background-color: #5a93fd;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* min-height: 100vh;
+  display: flex;
+  flex-direction: column; ESTAS 3 EN BODY
+  margin-top: auto; CON ESTAS 4 LINEAS QUEDA EL FOOTER ABAJO */
+
+footer {
+  margin-top: auto;
+}
+
+img {
+  width: 80px;
+}
+
+header {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#titulo {
+  font-size: 20px;
+}
+
+.avatar-img {
+  border-radius: 50%;
+}
+
+main {
+  padding: 12px;
+}
+
+section {
+  background: #f0f0f0;
+  margin: 8px 0;
+  box-shadow: 0 0 4px #000;
+  border-radius: 6px;
+  padding: 2px;
+}
+
+.titulos-secciones {
+  background-color: #64a7ff;
+  border-radius: 6px 6px 0 0;
+  padding: 4px;
+}
+
+ul {
+  padding: 12px;
+}
